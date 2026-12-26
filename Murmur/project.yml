@@ -1,0 +1,19 @@
+name: Murmur
+options:
+  bundleIdPrefix: app.murmur
+  deploymentTarget: { iOS: "16.0" }
+targets:
+  Murmur:
+    type: application
+    platform: iOS
+    sources: [Sources]
+    scheme: {}
+    settings:
+      TARGETED_DEVICE_FAMILY: "1"
+      PRODUCT_BUNDLE_IDENTIFIER: app.murmur.player
+    info:
+      path: Info.plist
+      properties:
+        UILaunchScreen: {}
+        UIBackgroundModes: [audio]
+        UISupportedInterfaceOrientations: [UIInterfaceOrientationPortrait]
